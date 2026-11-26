@@ -1,1 +1,69 @@
-/* Только то, чего нет в Tailwind. Стили и токены — этап 2. */
+/* Только то, чего нет в Tailwind: токены и базовые стили. */
+
+:root {
+  --color-primary: #1E3A8A;
+  --color-accent: #F59E0B;
+  --color-bg: #F9FAFB;
+  --color-text: #111827;
+  --color-text-muted: #6B7280;
+  --radius: 12px;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Компенсируем высоту sticky-шапки при переходе по якорям */
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background-color: var(--color-primary);
+  color: #FFFFFF;
+}
+
+/* Убираем стандартный маркер у <summary> (Firefox + WebKit) */
+summary {
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Видимый фокус для клавиатурной навигации */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* Мобильное меню: класс is-open добавляет JS на этапе 4 */
+#primary-nav.is-open {
+  display: block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  html .transition-colors,
+  html .transition-all,
+  html .transition-transform {
+    transition-duration: 0s;
+  }
+
+  html .hover\:-translate-y-1:hover {
+    transform: none;
+  }
+
+  html .group[open] .group-open\:rotate-180 {
+    transform: none;
+  }
+}
