@@ -85,7 +85,7 @@
             [ЗАГЛУШКА: подзаголовок в 1–2 строки об услугах и пользе для клиента]
           </p>
           <div class="mt-8 flex flex-col sm:flex-row gap-4">
-            <a href="#works" class="inline-flex items-center justify-center px-6 py-3 text-base font-medium text-primary bg-white rounded-lg hover:bg-gray-50 transition-colors duration-200">
+            <a href="#works" class="inline-flex items-center justify-center px-6 py-3 text-base font-semibold text-gray-900 bg-accent rounded-lg hover:bg-amber-400 transition-colors duration-200">
               Смотреть работы
             </a>
             <a href="#contacts" class="inline-flex items-center justify-center px-6 py-3 text-base font-medium text-white border-2 border-white/30 rounded-lg hover:border-white hover:bg-white/10 transition-colors duration-200">
@@ -110,114 +110,206 @@
       </div>
     </section>
 
-    <section id="services" aria-labelledby="services-title" class="py-16 sm:py-20 lg:py-24">
+    <section id="services" aria-labelledby="services-title" class="py-16 sm:py-20 lg:py-24 bg-white">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 id="services-title" class="font-heading text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Услуги</h2>
-        <p class="text-gray-500 mb-8 max-w-2xl">[ЗАГЛУШКА: короткое вступление о том, чем можете помочь]</p>
+        <div class="max-w-2xl mb-10 lg:mb-12">
+          <h2 id="services-title" class="font-heading text-2xl sm:text-3xl font-bold text-gray-900">Услуги</h2>
+          <p class="mt-4 text-gray-500">[ЗАГЛУШКА: короткое вступление о том, чем можете помочь]</p>
+        </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          <article class="bg-white rounded-lg border border-gray-200 shadow-card p-6 hover:shadow-card-hover hover:-translate-y-1 transition-all duration-200">
+          <article class="flex flex-col bg-white rounded-lg border border-gray-200 shadow-card p-6 hover:shadow-card-hover hover:-translate-y-1 hover:border-primary/30 transition-all duration-200">
+            <span class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-blue-50 text-primary mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <path d="M3 9h18M9 21V9"/>
+              </svg>
+            </span>
             <h3 class="font-heading text-lg font-bold text-gray-900 mb-2">Лендинги</h3>
-            <p class="text-gray-500 mb-4 text-sm">[ЗАГЛУШКА: описание услуги — одностраничные сайты для продаж и заявок]</p>
-            <p class="text-sm text-gray-500">Срок: [ЗАГЛУШКА: срок]</p>
-            <p class="mt-3 text-sm font-semibold text-primary">от [ЗАГЛУШКА: цена] ₽</p>
+            <p class="flex-1 text-sm text-gray-500">[ЗАГЛУШКА: описание услуги — одностраничные сайты для продаж и заявок]</p>
+            <dl class="mt-6 pt-4 border-t border-gray-100 space-y-2 text-sm">
+              <div class="flex items-center justify-between gap-4">
+                <dt class="text-gray-500">Срок</dt>
+                <dd class="font-medium text-gray-900">[ЗАГЛУШКА: срок]</dd>
+              </div>
+              <div class="flex items-center justify-between gap-4">
+                <dt class="text-gray-500">Цена</dt>
+                <dd class="font-semibold text-primary">от [ЗАГЛУШКА: цена] ₽</dd>
+              </div>
+            </dl>
           </article>
 
-          <article class="bg-white rounded-lg border border-gray-200 shadow-card p-6 hover:shadow-card-hover hover:-translate-y-1 transition-all duration-200">
+          <article class="flex flex-col bg-white rounded-lg border border-gray-200 shadow-card p-6 hover:shadow-card-hover hover:-translate-y-1 hover:border-primary/30 transition-all duration-200">
+            <span class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-blue-50 text-primary mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/>
+              </svg>
+            </span>
             <h3 class="font-heading text-lg font-bold text-gray-900 mb-2">Вёрстка по макету</h3>
-            <p class="text-gray-500 mb-4 text-sm">[ЗАГЛУШКА: описание услуги — Figma → адаптивный HTML/CSS]</p>
-            <p class="text-sm text-gray-500">Срок: [ЗАГЛУШКА: срок]</p>
-            <p class="mt-3 text-sm font-semibold text-primary">от [ЗАГЛУШКА: цена] ₽</p>
+            <p class="flex-1 text-sm text-gray-500">[ЗАГЛУШКА: описание услуги — Figma → адаптивный HTML/CSS]</p>
+            <dl class="mt-6 pt-4 border-t border-gray-100 space-y-2 text-sm">
+              <div class="flex items-center justify-between gap-4">
+                <dt class="text-gray-500">Срок</dt>
+                <dd class="font-medium text-gray-900">[ЗАГЛУШКА: срок]</dd>
+              </div>
+              <div class="flex items-center justify-between gap-4">
+                <dt class="text-gray-500">Цена</dt>
+                <dd class="font-semibold text-primary">от [ЗАГЛУШКА: цена] ₽</dd>
+              </div>
+            </dl>
           </article>
 
-          <article class="bg-white rounded-lg border border-gray-200 shadow-card p-6 hover:shadow-card-hover hover:-translate-y-1 transition-all duration-200">
+          <article class="flex flex-col bg-white rounded-lg border border-gray-200 shadow-card p-6 hover:shadow-card-hover hover:-translate-y-1 hover:border-primary/30 transition-all duration-200">
+            <span class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-blue-50 text-primary mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/>
+                <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/>
+                <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/>
+                <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/>
+                <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/>
+              </svg>
+            </span>
             <h3 class="font-heading text-lg font-bold text-gray-900 mb-2">Дизайн интерфейсов</h3>
-            <p class="text-gray-500 mb-4 text-sm">[ЗАГЛУШКА: описание услуги — UI/UX: макеты и прототипы]</p>
-            <p class="text-sm text-gray-500">Срок: [ЗАГЛУШКА: срок]</p>
-            <p class="mt-3 text-sm font-semibold text-primary">от [ЗАГЛУШКА: цена] ₽</p>
+            <p class="flex-1 text-sm text-gray-500">[ЗАГЛУШКА: описание услуги — UI/UX: макеты и прототипы]</p>
+            <dl class="mt-6 pt-4 border-t border-gray-100 space-y-2 text-sm">
+              <div class="flex items-center justify-between gap-4">
+                <dt class="text-gray-500">Срок</dt>
+                <dd class="font-medium text-gray-900">[ЗАГЛУШКА: срок]</dd>
+              </div>
+              <div class="flex items-center justify-between gap-4">
+                <dt class="text-gray-500">Цена</dt>
+                <dd class="font-semibold text-primary">от [ЗАГЛУШКА: цена] ₽</dd>
+              </div>
+            </dl>
           </article>
 
-          <article class="bg-white rounded-lg border border-gray-200 shadow-card p-6 hover:shadow-card-hover hover:-translate-y-1 transition-all duration-200">
+          <article class="flex flex-col bg-white rounded-lg border border-gray-200 shadow-card p-6 hover:shadow-card-hover hover:-translate-y-1 hover:border-primary/30 transition-all duration-200">
+            <span class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-blue-50 text-primary mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/>
+                <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/>
+                <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/>
+                <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/>
+              </svg>
+            </span>
             <h3 class="font-heading text-lg font-bold text-gray-900 mb-2">Сайты под ключ</h3>
-            <p class="text-gray-500 mb-4 text-sm">[ЗАГЛУШКА: описание услуги — дизайн, разработка и публикация]</p>
-            <p class="text-sm text-gray-500">Срок: [ЗАГЛУШКА: срок]</p>
-            <p class="mt-3 text-sm font-semibold text-primary">от [ЗАГЛУШКА: цена] ₽</p>
+            <p class="flex-1 text-sm text-gray-500">[ЗАГЛУШКА: описание услуги — дизайн, разработка и публикация]</p>
+            <dl class="mt-6 pt-4 border-t border-gray-100 space-y-2 text-sm">
+              <div class="flex items-center justify-between gap-4">
+                <dt class="text-gray-500">Срок</dt>
+                <dd class="font-medium text-gray-900">[ЗАГЛУШКА: срок]</dd>
+              </div>
+              <div class="flex items-center justify-between gap-4">
+                <dt class="text-gray-500">Цена</dt>
+                <dd class="font-semibold text-primary">от [ЗАГЛУШКА: цена] ₽</dd>
+              </div>
+            </dl>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="works" aria-labelledby="works-title" class="py-16 sm:py-20 lg:py-24">
+    <section id="works" aria-labelledby="works-title" class="py-16 sm:py-20 lg:py-24 bg-gray-50">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 id="works-title" class="font-heading text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Работы</h2>
-        <p class="text-gray-500 mb-8 max-w-2xl">[ЗАГЛУШКА: короткое вступление к портфолио]</p>
-
-        <div role="group" aria-label="Фильтр работ по категориям" class="flex flex-wrap gap-2 mb-8">
-          <button type="button" aria-pressed="true" class="px-4 py-2 text-sm font-medium rounded-lg bg-primary text-white">Все</button>
-          <button type="button" aria-pressed="false" class="px-4 py-2 text-sm font-medium rounded-lg bg-white text-gray-600 border border-gray-200 hover:border-primary hover:text-primary transition-colors duration-200">Лендинги</button>
-          <button type="button" aria-pressed="false" class="px-4 py-2 text-sm font-medium rounded-lg bg-white text-gray-600 border border-gray-200 hover:border-primary hover:text-primary transition-colors duration-200">Вёрстка</button>
-          <button type="button" aria-pressed="false" class="px-4 py-2 text-sm font-medium rounded-lg bg-white text-gray-600 border border-gray-200 hover:border-primary hover:text-primary transition-colors duration-200">UI</button>
-          <button type="button" aria-pressed="false" class="px-4 py-2 text-sm font-medium rounded-lg bg-white text-gray-600 border border-gray-200 hover:border-primary hover:text-primary transition-colors duration-200">Под ключ</button>
+        <div class="max-w-2xl mb-10 lg:mb-12">
+          <h2 id="works-title" class="font-heading text-2xl sm:text-3xl font-bold text-gray-900">Работы</h2>
+          <p class="mt-4 text-gray-500">[ЗАГЛУШКА: короткое вступление к портфолио]</p>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          <article class="bg-white rounded-lg border border-gray-200 shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-200">
-            <div class="aspect-video bg-gray-100 rounded-t-lg flex items-center justify-center text-gray-600 text-sm">[ЗАГЛУШКА: превью работы]</div>
+          <article class="bg-white rounded-lg border border-gray-200 shadow-card overflow-hidden hover:shadow-card-hover hover:-translate-y-1 transition-all duration-200">
+            <div class="aspect-video bg-gray-100 flex flex-col items-center justify-center gap-2 border-b border-gray-100 text-gray-500">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <circle cx="9" cy="9" r="2"/>
+                <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
+              </svg>
+              <span class="text-xs">[ЗАГЛУШКА: превью работы]</span>
+            </div>
             <div class="p-6">
+              <span class="inline-block px-3 py-1 mb-3 text-xs font-medium text-primary bg-blue-50 rounded-full">[ЗАГЛУШКА: тип услуги]</span>
               <h3 class="font-heading text-lg font-bold text-gray-900 mb-2">[ЗАГЛУШКА: название работы]</h3>
-              <p class="text-sm text-gray-500 mb-2">[ЗАГЛУШКА: тип услуги]</p>
-              <p class="text-sm text-gray-500 mb-4">[ЗАГЛУШКА: краткое описание]</p>
-              <button type="button" class="text-sm font-medium text-primary hover:text-primary/80 transition-colors duration-200">Подробнее →</button>
+              <p class="text-sm text-gray-500">[ЗАГЛУШКА: краткое описание]</p>
             </div>
           </article>
 
-          <article class="bg-white rounded-lg border border-gray-200 shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-200">
-            <div class="aspect-video bg-gray-100 rounded-t-lg flex items-center justify-center text-gray-600 text-sm">[ЗАГЛУШКА: превью работы]</div>
+          <article class="bg-white rounded-lg border border-gray-200 shadow-card overflow-hidden hover:shadow-card-hover hover:-translate-y-1 transition-all duration-200">
+            <div class="aspect-video bg-gray-100 flex flex-col items-center justify-center gap-2 border-b border-gray-100 text-gray-500">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <circle cx="9" cy="9" r="2"/>
+                <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
+              </svg>
+              <span class="text-xs">[ЗАГЛУШКА: превью работы]</span>
+            </div>
             <div class="p-6">
+              <span class="inline-block px-3 py-1 mb-3 text-xs font-medium text-primary bg-blue-50 rounded-full">[ЗАГЛУШКА: тип услуги]</span>
               <h3 class="font-heading text-lg font-bold text-gray-900 mb-2">[ЗАГЛУШКА: название работы]</h3>
-              <p class="text-sm text-gray-500 mb-2">[ЗАГЛУШКА: тип услуги]</p>
-              <p class="text-sm text-gray-500 mb-4">[ЗАГЛУШКА: краткое описание]</p>
-              <button type="button" class="text-sm font-medium text-primary hover:text-primary/80 transition-colors duration-200">Подробнее →</button>
+              <p class="text-sm text-gray-500">[ЗАГЛУШКА: краткое описание]</p>
             </div>
           </article>
 
-          <article class="bg-white rounded-lg border border-gray-200 shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-200">
-            <div class="aspect-video bg-gray-100 rounded-t-lg flex items-center justify-center text-gray-600 text-sm">[ЗАГЛУШКА: превью работы]</div>
+          <article class="bg-white rounded-lg border border-gray-200 shadow-card overflow-hidden hover:shadow-card-hover hover:-translate-y-1 transition-all duration-200">
+            <div class="aspect-video bg-gray-100 flex flex-col items-center justify-center gap-2 border-b border-gray-100 text-gray-500">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <circle cx="9" cy="9" r="2"/>
+                <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
+              </svg>
+              <span class="text-xs">[ЗАГЛУШКА: превью работы]</span>
+            </div>
             <div class="p-6">
+              <span class="inline-block px-3 py-1 mb-3 text-xs font-medium text-primary bg-blue-50 rounded-full">[ЗАГЛУШКА: тип услуги]</span>
               <h3 class="font-heading text-lg font-bold text-gray-900 mb-2">[ЗАГЛУШКА: название работы]</h3>
-              <p class="text-sm text-gray-500 mb-2">[ЗАГЛУШКА: тип услуги]</p>
-              <p class="text-sm text-gray-500 mb-4">[ЗАГЛУШКА: краткое описание]</p>
-              <button type="button" class="text-sm font-medium text-primary hover:text-primary/80 transition-colors duration-200">Подробнее →</button>
+              <p class="text-sm text-gray-500">[ЗАГЛУШКА: краткое описание]</p>
             </div>
           </article>
 
-          <article class="bg-white rounded-lg border border-gray-200 shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-200">
-            <div class="aspect-video bg-gray-100 rounded-t-lg flex items-center justify-center text-gray-600 text-sm">[ЗАГЛУШКА: превью работы]</div>
+          <article class="bg-white rounded-lg border border-gray-200 shadow-card overflow-hidden hover:shadow-card-hover hover:-translate-y-1 transition-all duration-200">
+            <div class="aspect-video bg-gray-100 flex flex-col items-center justify-center gap-2 border-b border-gray-100 text-gray-500">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <circle cx="9" cy="9" r="2"/>
+                <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
+              </svg>
+              <span class="text-xs">[ЗАГЛУШКА: превью работы]</span>
+            </div>
             <div class="p-6">
+              <span class="inline-block px-3 py-1 mb-3 text-xs font-medium text-primary bg-blue-50 rounded-full">[ЗАГЛУШКА: тип услуги]</span>
               <h3 class="font-heading text-lg font-bold text-gray-900 mb-2">[ЗАГЛУШКА: название работы]</h3>
-              <p class="text-sm text-gray-500 mb-2">[ЗАГЛУШКА: тип услуги]</p>
-              <p class="text-sm text-gray-500 mb-4">[ЗАГЛУШКА: краткое описание]</p>
-              <button type="button" class="text-sm font-medium text-primary hover:text-primary/80 transition-colors duration-200">Подробнее →</button>
+              <p class="text-sm text-gray-500">[ЗАГЛУШКА: краткое описание]</p>
             </div>
           </article>
 
-          <article class="bg-white rounded-lg border border-gray-200 shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-200">
-            <div class="aspect-video bg-gray-100 rounded-t-lg flex items-center justify-center text-gray-600 text-sm">[ЗАГЛУШКА: превью работы]</div>
+          <article class="bg-white rounded-lg border border-gray-200 shadow-card overflow-hidden hover:shadow-card-hover hover:-translate-y-1 transition-all duration-200">
+            <div class="aspect-video bg-gray-100 flex flex-col items-center justify-center gap-2 border-b border-gray-100 text-gray-500">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <circle cx="9" cy="9" r="2"/>
+                <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
+              </svg>
+              <span class="text-xs">[ЗАГЛУШКА: превью работы]</span>
+            </div>
             <div class="p-6">
+              <span class="inline-block px-3 py-1 mb-3 text-xs font-medium text-primary bg-blue-50 rounded-full">[ЗАГЛУШКА: тип услуги]</span>
               <h3 class="font-heading text-lg font-bold text-gray-900 mb-2">[ЗАГЛУШКА: название работы]</h3>
-              <p class="text-sm text-gray-500 mb-2">[ЗАГЛУШКА: тип услуги]</p>
-              <p class="text-sm text-gray-500 mb-4">[ЗАГЛУШКА: краткое описание]</p>
-              <button type="button" class="text-sm font-medium text-primary hover:text-primary/80 transition-colors duration-200">Подробнее →</button>
+              <p class="text-sm text-gray-500">[ЗАГЛУШКА: краткое описание]</p>
             </div>
           </article>
 
-          <article class="bg-white rounded-lg border border-gray-200 shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-200">
-            <div class="aspect-video bg-gray-100 rounded-t-lg flex items-center justify-center text-gray-600 text-sm">[ЗАГЛУШКА: превью работы]</div>
+          <article class="bg-white rounded-lg border border-gray-200 shadow-card overflow-hidden hover:shadow-card-hover hover:-translate-y-1 transition-all duration-200">
+            <div class="aspect-video bg-gray-100 flex flex-col items-center justify-center gap-2 border-b border-gray-100 text-gray-500">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <circle cx="9" cy="9" r="2"/>
+                <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
+              </svg>
+              <span class="text-xs">[ЗАГЛУШКА: превью работы]</span>
+            </div>
             <div class="p-6">
+              <span class="inline-block px-3 py-1 mb-3 text-xs font-medium text-primary bg-blue-50 rounded-full">[ЗАГЛУШКА: тип услуги]</span>
               <h3 class="font-heading text-lg font-bold text-gray-900 mb-2">[ЗАГЛУШКА: название работы]</h3>
-              <p class="text-sm text-gray-500 mb-2">[ЗАГЛУШКА: тип услуги]</p>
-              <p class="text-sm text-gray-500 mb-4">[ЗАГЛУШКА: краткое описание]</p>
-              <button type="button" class="text-sm font-medium text-primary hover:text-primary/80 transition-colors duration-200">Подробнее →</button>
+              <p class="text-sm text-gray-500">[ЗАГЛУШКА: краткое описание]</p>
             </div>
           </article>
         </div>
@@ -226,32 +318,34 @@
 
     <section id="process" aria-labelledby="process-title" class="py-16 sm:py-20 lg:py-24 bg-white">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 id="process-title" class="font-heading text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Процесс работы</h2>
-        <p class="text-gray-500 mb-8 max-w-2xl">[ЗАГЛУШКА: короткое вступление о прозрачности процесса]</p>
+        <div class="max-w-2xl mb-10 lg:mb-12">
+          <h2 id="process-title" class="font-heading text-2xl sm:text-3xl font-bold text-gray-900">Процесс работы</h2>
+          <p class="mt-4 text-gray-500">[ЗАГЛУШКА: короткое вступление о прозрачности процесса]</p>
+        </div>
 
         <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
           <li class="bg-gray-50 rounded-lg border border-gray-200 p-6">
-            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-white text-sm font-bold mb-4">1</span>
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary text-white font-heading text-sm font-bold mb-5">1</span>
             <h3 class="font-heading text-base font-bold text-gray-900 mb-2">Бриф</h3>
             <p class="text-sm text-gray-500">[ЗАГЛУШКА: что происходит на шаге]</p>
           </li>
           <li class="bg-gray-50 rounded-lg border border-gray-200 p-6">
-            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-white text-sm font-bold mb-4">2</span>
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary text-white font-heading text-sm font-bold mb-5">2</span>
             <h3 class="font-heading text-base font-bold text-gray-900 mb-2">Макет</h3>
             <p class="text-sm text-gray-500">[ЗАГЛУШКА: что происходит на шаге]</p>
           </li>
           <li class="bg-gray-50 rounded-lg border border-gray-200 p-6">
-            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-white text-sm font-bold mb-4">3</span>
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary text-white font-heading text-sm font-bold mb-5">3</span>
             <h3 class="font-heading text-base font-bold text-gray-900 mb-2">Разработка</h3>
             <p class="text-sm text-gray-500">[ЗАГЛУШКА: что происходит на шаге]</p>
           </li>
           <li class="bg-gray-50 rounded-lg border border-gray-200 p-6">
-            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-white text-sm font-bold mb-4">4</span>
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary text-white font-heading text-sm font-bold mb-5">4</span>
             <h3 class="font-heading text-base font-bold text-gray-900 mb-2">Правки</h3>
             <p class="text-sm text-gray-500">[ЗАГЛУШКА: что происходит на шаге]</p>
           </li>
           <li class="bg-gray-50 rounded-lg border border-gray-200 p-6">
-            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-white text-sm font-bold mb-4">5</span>
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary text-white font-heading text-sm font-bold mb-5">5</span>
             <h3 class="font-heading text-base font-bold text-gray-900 mb-2">Запуск</h3>
             <p class="text-sm text-gray-500">[ЗАГЛУШКА: что происходит на шаге]</p>
           </li>
@@ -259,116 +353,192 @@
       </div>
     </section>
 
-    <section id="technologies" aria-labelledby="technologies-title" class="py-16 sm:py-20 lg:py-24">
+    <section id="technologies" aria-labelledby="technologies-title" class="py-16 sm:py-20 lg:py-24 bg-gray-50">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 id="technologies-title" class="font-heading text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Технологии</h2>
+        <div class="max-w-2xl mb-10 lg:mb-12">
+          <h2 id="technologies-title" class="font-heading text-2xl sm:text-3xl font-bold text-gray-900">Технологии</h2>
+          <p class="mt-4 text-gray-500">[ЗАГЛУШКА: короткое вступление об инструментах]</p>
+        </div>
+
         <ul class="flex flex-wrap gap-3">
-          <li class="px-4 py-2 bg-white rounded-lg border border-gray-200 text-sm font-medium text-gray-700">HTML</li>
-          <li class="px-4 py-2 bg-white rounded-lg border border-gray-200 text-sm font-medium text-gray-700">CSS</li>
-          <li class="px-4 py-2 bg-white rounded-lg border border-gray-200 text-sm font-medium text-gray-700">JavaScript</li>
-          <li class="px-4 py-2 bg-white rounded-lg border border-gray-200 text-sm font-medium text-gray-700">Tailwind CSS</li>
-          <li class="px-4 py-2 bg-white rounded-lg border border-gray-200 text-sm font-medium text-gray-700">Figma</li>
-          <li class="px-4 py-2 bg-white rounded-lg border border-gray-200 text-sm font-medium text-gray-700">Git</li>
+          <li class="inline-flex items-center gap-3 px-4 py-3 bg-white rounded-lg border border-gray-200 text-sm font-medium text-gray-700">
+            <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <path d="M14 2v6h6M10 13l-2 2 2 2M14 17l2-2-2-2"/>
+            </svg>
+            HTML
+          </li>
+          <li class="inline-flex items-center gap-3 px-4 py-3 bg-white rounded-lg border border-gray-200 text-sm font-medium text-gray-700">
+            <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M18.37 2.63 14 7l-1.59-1.59a2 2 0 0 0-2.82 0L8 7l9 9 1.59-1.59a2 2 0 0 0 0-2.82L17 10l4.37-4.37a2.12 2.12 0 1 0-3-3Z"/>
+              <path d="M9 8c-2 3-4 3.5-7 4l8 10c2-1 6-5 6-7M14.5 17.5 4.5 15"/>
+            </svg>
+            CSS
+          </li>
+          <li class="inline-flex items-center gap-3 px-4 py-3 bg-white rounded-lg border border-gray-200 text-sm font-medium text-gray-700">
+            <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1"/>
+              <path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"/>
+            </svg>
+            JavaScript
+          </li>
+          <li class="inline-flex items-center gap-3 px-4 py-3 bg-white rounded-lg border border-gray-200 text-sm font-medium text-gray-700">
+            <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2M9.6 4.6A2 2 0 1 1 11 8H2M12.6 19.4A2 2 0 1 0 14 16H2"/>
+            </svg>
+            Tailwind CSS
+          </li>
+          <li class="inline-flex items-center gap-3 px-4 py-3 bg-white rounded-lg border border-gray-200 text-sm font-medium text-gray-700">
+            <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z"/>
+              <path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z"/>
+              <path d="M12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0z"/>
+              <path d="M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 1 1-7 0z"/>
+              <path d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z"/>
+            </svg>
+            Figma
+          </li>
+          <li class="inline-flex items-center gap-3 px-4 py-3 bg-white rounded-lg border border-gray-200 text-sm font-medium text-gray-700">
+            <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+              <line x1="6" y1="3" x2="6" y2="15"/>
+              <circle cx="18" cy="6" r="3"/>
+              <circle cx="6" cy="18" r="3"/>
+              <path d="M18 9a9 9 0 0 1-9 9"/>
+            </svg>
+            Git
+          </li>
         </ul>
       </div>
     </section>
 
     <section id="reviews" aria-labelledby="reviews-title" class="py-16 sm:py-20 lg:py-24 bg-white">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 id="reviews-title" class="font-heading text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Отзывы</h2>
-        <p class="text-gray-500 mb-8 max-w-2xl">[ЗАГЛУШКА: вступительный текст; отзывы ниже — примеры и будут заменены реальными]</p>
+        <div class="max-w-2xl mb-10 lg:mb-12">
+          <h2 id="reviews-title" class="font-heading text-2xl sm:text-3xl font-bold text-gray-900">Отзывы</h2>
+          <p class="mt-4 text-gray-500">[ЗАГЛУШКА: вступительный текст; отзывы ниже — примеры и будут заменены реальными]</p>
+        </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          <article class="bg-gray-50 rounded-lg border border-gray-200 p-6">
-            <blockquote class="mb-4">
-              <p class="text-gray-600 text-sm italic">[ЗАГЛУШКА: текст отзыва — пример]</p>
+          <article class="flex flex-col bg-gray-50 rounded-lg border border-gray-200 p-6">
+            <div class="flex items-center justify-between gap-4 mb-4">
+              <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/>
+                <path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/>
+              </svg>
+              <span class="px-3 py-1 text-xs font-medium text-amber-800 bg-amber-100 rounded-full">Пример</span>
+            </div>
+            <blockquote class="flex-1">
+              <p class="text-sm italic text-gray-600">[ЗАГЛУШКА: текст отзыва — пример]</p>
             </blockquote>
-            <p class="text-sm font-semibold text-gray-900">[ЗАГЛУШКА: имя клиента — пример]</p>
-            <p class="text-sm text-gray-500">[ЗАГЛУШКА: должность или проект — пример]</p>
+            <div class="mt-6 pt-4 border-t border-gray-200">
+              <p class="text-sm font-semibold text-gray-900">[ЗАГЛУШКА: имя клиента — пример]</p>
+              <p class="text-sm text-gray-500">[ЗАГЛУШКА: должность или проект — пример]</p>
+            </div>
           </article>
 
-          <article class="bg-gray-50 rounded-lg border border-gray-200 p-6">
-            <blockquote class="mb-4">
-              <p class="text-gray-600 text-sm italic">[ЗАГЛУШКА: текст отзыва — пример]</p>
+          <article class="flex flex-col bg-gray-50 rounded-lg border border-gray-200 p-6">
+            <div class="flex items-center justify-between gap-4 mb-4">
+              <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/>
+                <path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/>
+              </svg>
+              <span class="px-3 py-1 text-xs font-medium text-amber-800 bg-amber-100 rounded-full">Пример</span>
+            </div>
+            <blockquote class="flex-1">
+              <p class="text-sm italic text-gray-600">[ЗАГЛУШКА: текст отзыва — пример]</p>
             </blockquote>
-            <p class="text-sm font-semibold text-gray-900">[ЗАГЛУШКА: имя клиента — пример]</p>
-            <p class="text-sm text-gray-500">[ЗАГЛУШКА: должность или проект — пример]</p>
+            <div class="mt-6 pt-4 border-t border-gray-200">
+              <p class="text-sm font-semibold text-gray-900">[ЗАГЛУШКА: имя клиента — пример]</p>
+              <p class="text-sm text-gray-500">[ЗАГЛУШКА: должность или проект — пример]</p>
+            </div>
           </article>
 
-          <article class="bg-gray-50 rounded-lg border border-gray-200 p-6">
-            <blockquote class="mb-4">
-              <p class="text-gray-600 text-sm italic">[ЗАГЛУШКА: текст отзыва — пример]</p>
+          <article class="flex flex-col bg-gray-50 rounded-lg border border-gray-200 p-6">
+            <div class="flex items-center justify-between gap-4 mb-4">
+              <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/>
+                <path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/>
+              </svg>
+              <span class="px-3 py-1 text-xs font-medium text-amber-800 bg-amber-100 rounded-full">Пример</span>
+            </div>
+            <blockquote class="flex-1">
+              <p class="text-sm italic text-gray-600">[ЗАГЛУШКА: текст отзыва — пример]</p>
             </blockquote>
-            <p class="text-sm font-semibold text-gray-900">[ЗАГЛУШКА: имя клиента — пример]</p>
-            <p class="text-sm text-gray-500">[ЗАГЛУШКА: должность или проект — пример]</p>
+            <div class="mt-6 pt-4 border-t border-gray-200">
+              <p class="text-sm font-semibold text-gray-900">[ЗАГЛУШКА: имя клиента — пример]</p>
+              <p class="text-sm text-gray-500">[ЗАГЛУШКА: должность или проект — пример]</p>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="faq" aria-labelledby="faq-title" class="py-16 sm:py-20 lg:py-24">
+    <section id="faq" aria-labelledby="faq-title" class="py-16 sm:py-20 lg:py-24 bg-gray-50">
       <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 id="faq-title" class="font-heading text-2xl sm:text-3xl font-bold text-gray-900 mb-8">Частые вопросы</h2>
+        <div class="mb-10 lg:mb-12">
+          <h2 id="faq-title" class="font-heading text-2xl sm:text-3xl font-bold text-gray-900">Частые вопросы</h2>
+          <p class="mt-4 text-gray-500">[ЗАГЛУШКА: короткое вступление к вопросам]</p>
+        </div>
 
         <div class="space-y-4">
           <details class="group bg-white rounded-lg border border-gray-200 shadow-card">
-            <summary class="flex items-center justify-between cursor-pointer list-none p-4 font-medium text-gray-900 hover:text-primary transition-colors duration-200">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none p-5 font-medium text-gray-900 hover:text-primary transition-colors duration-200">
               Сколько времени занимает разработка сайта?
-              <svg class="w-5 h-5 ml-4 shrink-0 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+              <svg class="w-5 h-5 shrink-0 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
               </svg>
             </summary>
-            <p class="px-4 pb-4 text-sm text-gray-500">[ЗАГЛУШКА: ответ о сроках]</p>
+            <p class="px-5 pb-5 text-sm text-gray-500">[ЗАГЛУШКА: ответ о сроках]</p>
           </details>
 
           <details class="group bg-white rounded-lg border border-gray-200 shadow-card">
-            <summary class="flex items-center justify-between cursor-pointer list-none p-4 font-medium text-gray-900 hover:text-primary transition-colors duration-200">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none p-5 font-medium text-gray-900 hover:text-primary transition-colors duration-200">
               Сколько правок можно внести?
-              <svg class="w-5 h-5 ml-4 shrink-0 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+              <svg class="w-5 h-5 shrink-0 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
               </svg>
             </summary>
-            <p class="px-4 pb-4 text-sm text-gray-500">[ЗАГЛУШКА: ответ о правках]</p>
+            <p class="px-5 pb-5 text-sm text-gray-500">[ЗАГЛУШКА: ответ о правках]</p>
           </details>
 
           <details class="group bg-white rounded-lg border border-gray-200 shadow-card">
-            <summary class="flex items-center justify-between cursor-pointer list-none p-4 font-medium text-gray-900 hover:text-primary transition-colors duration-200">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none p-5 font-medium text-gray-900 hover:text-primary transition-colors duration-200">
               Как происходит оплата?
-              <svg class="w-5 h-5 ml-4 shrink-0 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+              <svg class="w-5 h-5 shrink-0 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
               </svg>
             </summary>
-            <p class="px-4 pb-4 text-sm text-gray-500">[ЗАГЛУШКА: ответ об оплате]</p>
+            <p class="px-5 pb-5 text-sm text-gray-500">[ЗАГЛУШКА: ответ об оплате]</p>
           </details>
 
           <details class="group bg-white rounded-lg border border-gray-200 shadow-card">
-            <summary class="flex items-center justify-between cursor-pointer list-none p-4 font-medium text-gray-900 hover:text-primary transition-colors duration-200">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none p-5 font-medium text-gray-900 hover:text-primary transition-colors duration-200">
               Нужна ли поддержка после запуска?
-              <svg class="w-5 h-5 ml-4 shrink-0 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+              <svg class="w-5 h-5 shrink-0 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
               </svg>
             </summary>
-            <p class="px-4 pb-4 text-sm text-gray-500">[ЗАГЛУШКА: ответ о поддержке]</p>
+            <p class="px-5 pb-5 text-sm text-gray-500">[ЗАГЛУШКА: ответ о поддержке]</p>
           </details>
 
           <details class="group bg-white rounded-lg border border-gray-200 shadow-card">
-            <summary class="flex items-center justify-between cursor-pointer list-none p-4 font-medium text-gray-900 hover:text-primary transition-colors duration-200">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none p-5 font-medium text-gray-900 hover:text-primary transition-colors duration-200">
               Что нужно, чтобы начать работу?
-              <svg class="w-5 h-5 ml-4 shrink-0 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+              <svg class="w-5 h-5 shrink-0 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
               </svg>
             </summary>
-            <p class="px-4 pb-4 text-sm text-gray-500">[ЗАГЛУШКА: ответ о старте работы]</p>
+            <p class="px-5 pb-5 text-sm text-gray-500">[ЗАГЛУШКА: ответ о старте работы]</p>
           </details>
 
           <details class="group bg-white rounded-lg border border-gray-200 shadow-card">
-            <summary class="flex items-center justify-between cursor-pointer list-none p-4 font-medium text-gray-900 hover:text-primary transition-colors duration-200">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none p-5 font-medium text-gray-900 hover:text-primary transition-colors duration-200">
               Что входит в стоимость?
-              <svg class="w-5 h-5 ml-4 shrink-0 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+              <svg class="w-5 h-5 shrink-0 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
               </svg>
             </summary>
-            <p class="px-4 pb-4 text-sm text-gray-500">[ЗАГЛУШКА: ответ о составе стоимости]</p>
+            <p class="px-5 pb-5 text-sm text-gray-500">[ЗАГЛУШКА: ответ о составе стоимости]</p>
           </details>
         </div>
       </div>
