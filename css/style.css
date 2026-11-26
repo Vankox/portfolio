@@ -13,6 +13,8 @@ html {
   scroll-behavior: smooth;
   /* Компенсируем высоту sticky-шапки при переходе по якорям */
   scroll-padding-top: 5rem;
+  /* Не даём странице дёргаться при блокировке прокрутки под модалкой */
+  scrollbar-gutter: stable;
 }
 
 body {
@@ -43,9 +45,118 @@ summary::-webkit-details-marker {
   outline-offset: 2px;
 }
 
-/* Мобильное меню: класс is-open добавляет JS на этапе 4 */
+/* Мобильное меню: класс is-open добавляет JS */
 #primary-nav.is-open {
   display: block;
+}
+
+/* Иконка бургера меняется на крестик в открытом состоянии */
+#menu-toggle .menu-icon-close {
+  display: none;
+}
+
+#menu-toggle[aria-expanded="true"] .menu-icon-open {
+  display: none;
+}
+
+#menu-toggle[aria-expanded="true"] .menu-icon-close {
+  display: block;
+}
+
+/* Активный пункт меню при прокрутке */
+#primary-nav .nav-link[aria-current="location"] {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+/* Сообщения об ошибках формы */
+.field-error {
+  margin-top: 4px;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: #B91C1C;
+}
+
+.field-error:empty {
+  display: none;
+}
+
+#contact-form .is-invalid {
+  border-color: #B91C1C;
+}
+
+#contact-form .is-invalid:focus {
+  --tw-ring-color: #B91C1C;
+}
+
+#form-status:empty {
+  display: none;
+}
+
+/* Активный фильтр работ */
+.work-filter[aria-pressed="true"],
+.work-filter[aria-pressed="true"]:hover {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #FFFFFF;
+}
+
+.work-card.is-hidden {
+  display: none;
+}
+
+/* Плавное появление секций при прокрутке */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 500ms ease-out, transform 500ms ease-out;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Модальное окно работы */
+#work-modal .work-modal-body {
+  overscroll-behavior: contain;
+}
+
+#work-modal::backdrop {
+  background-color: rgba(17, 24, 39, 0.6);
+}
+
+#work-modal[open] {
+  animation: work-modal-in 200ms ease-out;
+}
+
+#work-modal[open]::backdrop {
+  animation: work-modal-backdrop-in 200ms ease-out;
+}
+
+@keyframes work-modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes work-modal-backdrop-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Запрет прокрутки страницы под модальным окном */
+body.modal-open {
+  overflow: hidden;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -65,5 +176,16 @@ summary::-webkit-details-marker {
 
   html .group[open] .group-open\:rotate-180 {
     transform: none;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  #work-modal[open],
+  #work-modal[open]::backdrop {
+    animation: none;
   }
 }
