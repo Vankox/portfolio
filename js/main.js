@@ -209,28 +209,6 @@
     });
   }
 
-  // Фильтр работ по категориям
-  const filterButtons = Array.from(document.querySelectorAll('[data-filter]'));
-  const workCards = Array.from(document.querySelectorAll('.work-card'));
-
-  if (filterButtons.length && workCards.length) {
-    const applyFilter = (filter) => {
-      workCards.forEach((card) => {
-        const categories = (card.dataset.category || '').split(' ');
-        const isVisible = filter === 'all' || categories.includes(filter);
-        card.classList.toggle('is-hidden', !isVisible);
-      });
-
-      filterButtons.forEach((button) => {
-        button.setAttribute('aria-pressed', String(button.dataset.filter === filter));
-      });
-    };
-
-    filterButtons.forEach((button) => {
-      button.addEventListener('click', () => applyFilter(button.dataset.filter));
-    });
-  }
-
   // Модальное окно работы
   const workModal = document.getElementById('work-modal');
   const worksGrid = document.getElementById('works-grid');
@@ -246,6 +224,12 @@
     const modalClose = document.getElementById('work-modal-close');
     let lastFocusedElement = null;
 
+    // Подсвечиваем не заполненные места вида [ВПИШИТЕ: ...] / [ЗАГЛУШКА: ...]
+    const setModalText = (element, text) => {
+      element.textContent = text;
+      element.classList.toggle('stub', /\[(ВПИШИТЕ|ЗАГЛУШКА)[:\]\s]/.test(text));
+    };
+
     const openWorkModal = (card) => {
       const type = card.querySelector('.work-card-type');
       const title = card.querySelector('.work-card-title');
@@ -254,10 +238,10 @@
       lastFocusedElement = trigger;
       modalType.textContent = type ? type.textContent : '';
       modalTitle.textContent = title ? title.textContent : '';
-      modalTask.textContent = card.dataset.task || '';
-      modalSolution.textContent = card.dataset.solution || '';
-      modalResult.textContent = card.dataset.result || '';
-      modalTech.textContent = card.dataset.tech || '';
+      setModalText(modalTask, card.dataset.task || '');
+      setModalText(modalSolution, card.dataset.solution || '');
+      setModalText(modalResult, card.dataset.result || '');
+      setModalText(modalTech, card.dataset.tech || '');
       modalDemo.href = card.dataset.demo || '#';
 
       workModal.showModal();

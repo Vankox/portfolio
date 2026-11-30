@@ -93,16 +93,13 @@ summary::-webkit-details-marker {
   display: none;
 }
 
-/* Активный фильтр работ */
-.work-filter[aria-pressed="true"],
-.work-filter[aria-pressed="true"]:hover {
-  background-color: var(--color-primary);
-  border-color: var(--color-primary);
-  color: #FFFFFF;
-}
-
-.work-card.is-hidden {
-  display: none;
+/* Явная заглушка для контента, который ещё не вписан */
+.stub {
+  padding: 0 4px;
+  border-radius: 4px;
+  background-color: #FEF3C7;
+  color: #92400E;
+  font-weight: 600;
 }
 
 /* Плавное появление секций при прокрутке */
