@@ -122,6 +122,8 @@
       setModalText(modalResult, card.dataset.result || '');
       setModalText(modalTech, card.dataset.tech || '');
       modalDemo.href = card.dataset.demo || '#';
+      // У карточек без data-demo кнопку демо в окне не показываем
+      modalDemo.hidden = !card.dataset.demo;
 
       workModal.showModal();
       document.body.classList.add('modal-open');
